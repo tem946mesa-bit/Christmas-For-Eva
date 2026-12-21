@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 // ==========================================
 // CHRISTMAS FOR EVA
@@ -572,7 +572,7 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 });
-=======
+
 // ==========================================
 // CHRISTMAS FOR EVA
 // JavaScript - Soft Pink Christmas Theme
@@ -885,4 +885,4 @@ document.addEventListener("DOMContentLoaded", function () {
 
   console.log("Christmas for Eva Website Loaded Successfully ♡");
 });
->>>>>>> f609cde36c1a44dfbeb8c7e07e25e1f6e20aac98
+
