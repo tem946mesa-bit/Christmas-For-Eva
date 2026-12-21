@@ -1,22 +1,19 @@
-<<<<<<< HEAD
 
 /* ==========================================
    CHRISTMAS FOR EVA
-   SOFT PINK RESPONSIVE THEME
+   RESPONSIVE MOBILE DESIGN
 ========================================== */
 
 :root {
     --bg: #F7F3F0;
-    --bg-dark: #F5DDE1;
     --pink: #EBAFBD;
-    --pink-light: #F9E8EC;
     --rose: #D98FA3;
     --deep-rose: #A85D70;
     --cream: #FFF9F8;
     --text: #5F4650;
     --muted: #947B84;
     --line: rgba(168, 93, 112, .22);
-    --shadow: 0 15px 45px rgba(168, 93, 112, .12);
+    --shadow: 0 12px 35px rgba(168, 93, 112, .12);
 }
 
 * {
@@ -33,35 +30,25 @@ html {
 body {
     width: 100%;
     min-width: 320px;
+    overflow-x: hidden;
     background: var(--bg);
     color: var(--text);
     font-family: "Manrope", sans-serif;
-    overflow-x: hidden;
 }
 
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    opacity: .2;
-    background-image: radial-gradient(#EBAFBD 1px, transparent 1px);
-    background-size: 45px 45px;
+img {
+    display: block;
+    max-width: 100%;
 }
 
 a {
-    text-decoration: none;
     color: inherit;
+    text-decoration: none;
 }
 
 button {
     font: inherit;
     cursor: pointer;
-}
-
-img {
-    max-width: 100%;
 }
 
 #snow {
@@ -74,7 +61,7 @@ img {
 }
 
 /* ==========================================
-   WELCOME SCREEN
+   WELCOME
 ========================================== */
 
 .welcome-screen {
@@ -85,13 +72,10 @@ img {
     place-items: center;
     padding: 20px;
     overflow-y: auto;
-
     background:
         radial-gradient(ellipse at 50% 0%, #F9E8EC, transparent 55%),
-        radial-gradient(ellipse at 50% 100%, #F2C8D0, transparent 55%),
         linear-gradient(135deg, #FFF9F8, #F5DDE1, #F7EAF0);
-
-    transition: opacity .8s ease, visibility .8s ease;
+    transition: opacity .8s, visibility .8s;
 }
 
 .welcome-screen.hidden {
@@ -103,8 +87,8 @@ img {
 .welcome-screen::before {
     content: "";
     position: absolute;
-    inset: 18px;
-    border: 1px solid rgba(168, 93, 112, .3);
+    inset: 15px;
+    border: 1px solid #A85D7044;
     border-radius: 20px;
     pointer-events: none;
 }
@@ -114,130 +98,109 @@ img {
     z-index: 2;
     width: 100%;
     max-width: 650px;
+    padding: 35px 20px;
     text-align: center;
-    padding: 45px 30px;
 }
 
 .welcome-tree {
-    font-size: 90px;
-    margin-bottom: 25px;
-    filter: drop-shadow(0 0 25px #EBAFBD88);
+    font-size: clamp(55px, 12vw, 90px);
+    margin-bottom: 20px;
     animation: treeFloat 3s ease-in-out infinite;
 }
 
 .welcome-subtitle {
     color: var(--deep-rose);
-    letter-spacing: 5px;
-    font-size: 11px;
+    letter-spacing: 3px;
+    font-size: 10px;
     font-weight: 700;
 }
 
 .welcome-content h1 {
     color: var(--deep-rose);
-    font: clamp(50px, 10vw, 95px)/1.1 "Great Vibes", cursive;
-    margin: 22px 0;
-    text-shadow: 0 0 25px #EBAFBD66;
+    font: clamp(48px, 10vw, 90px)/1.2 "Great Vibes", cursive;
+    margin: 20px 0;
 }
 
 .welcome-divider {
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     gap: 18px;
     color: var(--rose);
-    font-size: 23px;
     margin: 20px 0;
 }
 
 .welcome-divider span {
+    width: 55px;
     height: 1px;
-    width: 65px;
     background: var(--rose);
 }
 
 .welcome-content > p {
+    max-width: 450px;
+    margin: 0 auto 25px;
     color: #785E68;
-    font: 22px/1.8 "Cormorant Garamond", serif;
-    max-width: 480px;
-    margin: 0 auto 32px;
+    font: 21px/1.7 "Cormorant Garamond", serif;
 }
 
 .enter-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
-    min-width: 260px;
-    padding: 17px 28px;
-    border: 1px solid #FFFFFF;
+    gap: 15px;
+    padding: 15px 27px;
+    min-width: 240px;
+    border: 1px solid white;
     border-radius: 50px;
-    color: #663F50;
     background: linear-gradient(135deg, #F5DDE1, #EBAFBD);
+    color: #663F50;
     font-weight: 800;
-    font-size: 13px;
-    box-shadow: 0 10px 40px #D98FA355;
-    transition: .3s;
-}
-
-.enter-btn:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 45px #D98FA377;
-}
-
-.enter-btn .arrow {
-    font-size: 20px;
+    box-shadow: var(--shadow);
 }
 
 .welcome-footer {
-    margin-top: 35px;
+    margin-top: 25px;
     color: var(--deep-rose);
-    font: 27px "Great Vibes", cursive;
+    font: 26px "Great Vibes", cursive;
 }
 
 .welcome-bottom {
     position: absolute;
-    bottom: 35px;
+    bottom: 25px;
     color: var(--deep-rose);
     font-size: 9px;
-    letter-spacing: 5px;
+    letter-spacing: 3px;
 }
 
 .welcome-decoration {
     position: absolute;
     color: var(--rose);
-    opacity: .35;
-    font-size: 50px;
-    animation: sparkle 4s ease-in-out infinite;
+    opacity: .4;
+    font-size: 35px;
+    animation: sparkle 4s infinite;
 }
 
 .decoration-one {
     top: 15%;
-    left: 12%;
+    left: 10%;
 }
 
 .decoration-two {
-    top: 25%;
-    right: 15%;
-    animation-delay: 1s;
+    top: 20%;
+    right: 10%;
 }
 
 .decoration-three {
     bottom: 15%;
-    left: 18%;
-    animation-delay: 2s;
+    left: 12%;
 }
 
 @keyframes treeFloat {
-    50% {
-        transform: translateY(-12px);
-    }
+    50% { transform: translateY(-10px); }
 }
 
 @keyframes sparkle {
-    50% {
-        opacity: .8;
-        transform: rotate(25deg) scale(1.3);
-    }
+    50% { transform: rotate(25deg) scale(1.3); }
 }
 
 /* ==========================================
@@ -247,12 +210,23 @@ img {
 .website {
     opacity: 0;
     visibility: hidden;
-    transition: opacity 1s ease;
+    transition: opacity 1s;
 }
 
 .website.visible {
     opacity: 1;
     visibility: visible;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: .2;
+    background-image: radial-gradient(#EBAFBD 1px, transparent 1px);
+    background-size: 40px 40px;
 }
 
 /* ==========================================
@@ -266,14 +240,11 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
-    padding: 15px clamp(18px, 5vw, 75px);
-
-    background: rgba(255, 249, 248, .94);
-    backdrop-filter: blur(18px);
-
+    gap: 15px;
+    padding: 13px clamp(18px, 5vw, 75px);
+    background: #FFF9F8F2;
+    backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--line);
-    box-shadow: 0 5px 25px #A85D7010;
 }
 
 .brand {
@@ -288,13 +259,10 @@ img {
 
 .nav {
     display: flex;
-    gap: clamp(12px, 2.5vw, 35px);
-    font-size: 12px;
+    align-items: center;
+    gap: clamp(15px, 2.5vw, 35px);
     color: #785E68;
-}
-
-.nav a {
-    transition: .3s;
+    font-size: 12px;
 }
 
 .nav a:hover {
@@ -302,49 +270,36 @@ img {
 }
 
 .nav-button {
-    padding: 11px 19px;
+    padding: 11px 18px;
     border-radius: 50px;
-    color: #663F50;
     background: linear-gradient(135deg, #F5DDE1, #EBAFBD);
+    color: #663F50;
     font-size: 11px;
     font-weight: 800;
 }
 
 .menu-toggle {
     display: none;
-    color: var(--deep-rose);
-    background: transparent;
     border: none;
+    background: transparent;
+    color: var(--deep-rose);
     font-size: 25px;
 }
 
 /* ==========================================
-   HERO SECTION
+   HERO
 ========================================== */
 
 .hero {
-    position: relative;
-    min-height: 680px;
     display: grid;
     grid-template-columns: .9fr 1.1fr;
     align-items: center;
-    gap: 55px;
+    gap: 45px;
+    min-height: 650px;
     padding: 65px clamp(25px, 9vw, 130px);
-
     background:
         radial-gradient(ellipse at 15% 60%, #F5DDE1, transparent 50%),
-        radial-gradient(ellipse at 90% 10%, #EBAFBD44, transparent 45%),
         linear-gradient(120deg, #FFF9F8, #F7E9ED);
-}
-
-.hero-decoration {
-    position: absolute;
-    top: 15%;
-    right: 8%;
-    font-size: 80px;
-    color: var(--rose);
-    opacity: .3;
-    pointer-events: none;
 }
 
 .hero-image-area {
@@ -355,54 +310,46 @@ img {
 .image-frame {
     position: relative;
     width: 100%;
-    max-width: 400px;
+    max-width: 380px;
     padding: 12px;
     border: 1px solid var(--rose);
     border-radius: 220px 220px 25px 25px;
-    box-shadow: 0 20px 70px #A85D7020, 0 0 40px #EBAFBD33;
     background: linear-gradient(145deg, #EBAFBD55, #FFFFFF88);
+    box-shadow: var(--shadow);
 }
 
 .hero-photo {
-    display: block;
     width: 100%;
     aspect-ratio: 4 / 5;
     object-fit: cover;
     border-radius: 210px 210px 17px 17px;
-    background: var(--bg-dark);
 }
 
 .image-decoration {
     position: absolute;
     top: 12%;
-    right: -18px;
-    z-index: 2;
+    right: -15px;
     color: var(--deep-rose);
-    font-size: 40px;
+    font-size: 35px;
 }
 
 .photo-caption {
     position: absolute;
-    bottom: 30px;
+    bottom: 25px;
     left: 50%;
     transform: translateX(-50%);
-    padding: 12px 22px;
     white-space: nowrap;
+    padding: 10px 20px;
     border-radius: 50px;
-    background: #FFF9F0E8;
+    background: #FFF9F0EE;
     border: 1px solid var(--rose);
     color: var(--deep-rose);
-    font: 22px "Great Vibes", cursive;
-    box-shadow: 0 5px 20px #A85D7020;
-}
-
-.photo-caption span {
-    color: var(--rose);
+    font: 21px "Great Vibes", cursive;
 }
 
 .hero-content {
     width: 100%;
-    max-width: 650px;
+    max-width: 620px;
     text-align: center;
     justify-self: center;
 }
@@ -411,27 +358,25 @@ img {
     color: var(--deep-rose);
     letter-spacing: 3px;
     font-size: 10px;
-    line-height: 2;
 }
 
 .hero-content h1 {
-    margin: 22px 0 0;
+    margin-top: 20px;
     color: var(--deep-rose);
-    font: clamp(65px, 8vw, 110px)/1 "Great Vibes", cursive;
-    text-shadow: 0 0 25px #EBAFBD55;
+    font: clamp(60px, 8vw, 105px)/1.1 "Great Vibes", cursive;
 }
 
 .dear-name {
-    margin: 0 0 25px;
+    margin-bottom: 20px;
     color: #D47F98;
-    font: clamp(38px, 5vw, 65px) "Great Vibes", cursive;
+    font: clamp(38px, 5vw, 60px) "Great Vibes", cursive;
 }
 
 .hero-content > p {
+    max-width: 520px;
+    margin: 0 auto 25px;
     color: #785E68;
-    font: 22px/1.9 "Cormorant Garamond", serif;
-    max-width: 530px;
-    margin: 0 auto 28px;
+    font: 21px/1.8 "Cormorant Garamond", serif;
 }
 
 /* ==========================================
@@ -442,21 +387,19 @@ img {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
     padding: 14px 25px;
-    border: 1px solid #FFFFFF;
+    border: 1px solid white;
     border-radius: 50px;
     background: linear-gradient(135deg, #F5DDE1, #D98FA3);
     color: #663F50;
     font-size: 12px;
     font-weight: 800;
-    box-shadow: 0 8px 25px #D98FA333;
+    box-shadow: var(--shadow);
     transition: .3s;
 }
 
 .gold-button:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 35px #D98FA366;
+    transform: translateY(-3px);
 }
 
 /* ==========================================
@@ -466,26 +409,25 @@ img {
 .music-player {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 13px;
     width: 100%;
-    max-width: 400px;
-    margin: 35px auto 0;
-    padding: 13px 18px;
-    background: #FFFFFFCC;
+    max-width: 390px;
+    margin: 30px auto 0;
+    padding: 12px 16px;
     border: 1px solid var(--pink);
     border-radius: 60px;
-    box-shadow: 0 10px 30px #A85D7018;
+    background: #FFFFFFDD;
+    box-shadow: var(--shadow);
 }
 
 .play-button {
-    width: 45px;
-    height: 45px;
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
     border: none;
     border-radius: 50%;
     background: linear-gradient(135deg, #F5DDE1, #D98FA3);
     color: #663F50;
-    font-size: 17px;
 }
 
 .track-info {
@@ -509,40 +451,39 @@ img {
 
 .music-icon {
     color: var(--rose);
-    font-size: 25px;
+    font-size: 23px;
 }
 
 /* ==========================================
-   CHRISTMAS BANNER
+   BANNER
 ========================================== */
 
 .christmas-banner {
     display: flex;
-    justify-content: center;
     align-items: center;
-    gap: 35px;
-    padding: 45px 20px;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 15px;
     text-align: center;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
     background: linear-gradient(90deg, #F5DDE1, #FCECEF, #F5DDE1);
+    border-block: 1px solid var(--line);
 }
 
 .christmas-banner span {
     color: var(--deep-rose);
     font-size: 9px;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
 }
 
 .christmas-banner h2 {
-    color: var(--deep-rose);
-    font: 40px "Great Vibes", cursive;
     margin-top: 8px;
+    color: var(--deep-rose);
+    font: 38px "Great Vibes", cursive;
 }
 
 .banner-item {
     color: var(--rose);
-    font-size: 40px;
+    font-size: 35px;
 }
 
 /* ==========================================
@@ -550,26 +491,25 @@ img {
 ========================================== */
 
 .content-section {
-    padding: 90px clamp(18px, 5vw, 75px);
-    background:
-        radial-gradient(ellipse at center, #F5DDE166, transparent 75%);
+    padding: 80px clamp(18px, 5vw, 75px);
+    background: radial-gradient(ellipse at center, #F5DDE166, transparent 75%);
 }
 
 .section-heading {
+    margin-bottom: 40px;
     text-align: center;
-    margin-bottom: 45px;
 }
 
 .section-heading > span {
     color: var(--deep-rose);
-    letter-spacing: 4px;
     font-size: 10px;
+    letter-spacing: 3px;
 }
 
 .section-heading h2 {
+    margin: 13px 0;
     color: var(--deep-rose);
     font: clamp(38px, 5vw, 55px) "Great Vibes", cursive;
-    margin: 13px 0;
 }
 
 .section-heading p {
@@ -584,50 +524,45 @@ img {
 .cards {
     display: grid;
     grid-template-columns: 1fr 1.3fr 1fr;
-    gap: 22px;
-    max-width: 1450px;
+    gap: 20px;
+    max-width: 1400px;
     margin: auto;
 }
 
 .card {
     min-width: 0;
-    padding: 28px 24px;
+    padding: 27px 23px;
     border: 1px solid #E8C5CE;
     border-radius: 22px;
-    background: linear-gradient(145deg, #FFFFFF, #FFF5F6);
+    background: linear-gradient(145deg, white, #FFF5F6);
     box-shadow: var(--shadow);
-    transition: transform .3s, border-color .3s;
+    transition: .3s;
 }
 
 .card:hover {
-    transform: translateY(-7px);
-    border-color: var(--rose);
-    box-shadow: 0 18px 45px #A85D7020;
+    transform: translateY(-5px);
 }
 
 .card-icon {
-    color: var(--rose);
+    margin-bottom: 15px;
     font-size: 27px;
-    margin-bottom: 18px;
 }
 
 .card-label {
     display: block;
+    margin-bottom: 10px;
     color: #D47F98;
     font-size: 9px;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
+    letter-spacing: 2px;
 }
 
 .card h2 {
+    margin-bottom: 18px;
     color: var(--deep-rose);
     font: 32px "Great Vibes", cursive;
-    margin-bottom: 20px;
 }
 
-/* ==========================================
-   LETTER
-========================================== */
+/* LETTER */
 
 .letter-content {
     color: #785E68;
@@ -635,38 +570,36 @@ img {
 }
 
 .letter-content p {
-    margin-bottom: 13px;
+    margin-bottom: 12px;
 }
 
 .signature {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    margin-top: 25px;
+    margin-top: 22px;
     color: var(--deep-rose);
-    font: 22px "Cormorant Garamond", serif;
+    font: 20px "Cormorant Garamond", serif;
 }
 
 .signature strong {
-    font: 27px "Great Vibes", cursive;
     margin-top: 5px;
+    font: 25px "Great Vibes", cursive;
 }
 
-/* ==========================================
-   WISH LIST
-========================================== */
+/* WISHES */
 
 .wish-list {
     display: grid;
-    gap: 18px;
+    gap: 14px;
     color: #785E68;
     font: 18px/1.6 "Cormorant Garamond", serif;
 }
 
 .wish-list p {
     padding: 12px;
-    background: #FCECEF;
     border-radius: 12px;
+    background: #FCECEF;
 }
 
 /* ==========================================
@@ -685,39 +618,34 @@ img {
 }
 
 .gallery-grid img {
-    display: block;
     width: 100%;
     aspect-ratio: 3 / 4;
     object-fit: cover;
-    border-radius: 15px;
     border: 1px solid var(--pink);
-    background: var(--bg-dark);
+    border-radius: 15px;
     cursor: zoom-in;
-    transition: transform .3s, filter .3s;
-    box-shadow: 0 5px 15px #A85D7015;
+    transition: .3s;
 }
 
 .gallery-grid img:hover {
-    transform: scale(1.04);
-    filter: brightness(1.05);
+    transform: scale(1.03);
 }
 
 .gallery-note {
+    margin-top: 20px;
     color: var(--muted);
     font-size: 11px;
     text-align: center;
-    margin-top: 20px;
 }
 
 /* ==========================================
-   SURPRISE GIFT
+   SURPRISE
 ========================================== */
 
 .gift-illustration {
-    text-align: center;
-    font-size: 90px;
     padding: 15px;
-    filter: drop-shadow(0 0 20px #EBAFBD88);
+    text-align: center;
+    font-size: 80px;
     animation: giftFloat 3s ease-in-out infinite;
 }
 
@@ -729,55 +657,51 @@ img {
 
 .gift-button {
     display: flex;
-    margin: 25px auto 0;
+    margin: 20px auto 0;
 }
 
 @keyframes giftFloat {
-    50% {
-        transform: translateY(-10px) rotate(5deg);
-    }
+    50% { transform: translateY(-8px) rotate(5deg); }
 }
 
 /* ==========================================
-   FINAL SECTION
+   FINAL
 ========================================== */
 
 .final-section {
+    padding: 80px 20px;
     text-align: center;
-    padding: 90px 20px;
-    background:
-        radial-gradient(ellipse at center, #F5DDE1, transparent 75%),
-        #FFF9F8;
+    background: radial-gradient(ellipse at center, #F5DDE1, transparent 75%), #FFF9F8;
     border-top: 1px solid var(--line);
 }
 
 .final-star {
-    color: var(--rose);
-    font-size: 55px;
     margin-bottom: 20px;
+    color: var(--rose);
+    font-size: 50px;
 }
 
 .final-section > span {
     color: var(--deep-rose);
     font-size: 10px;
-    letter-spacing: 5px;
+    letter-spacing: 4px;
 }
 
 .final-section h2 {
+    margin: 20px 0;
     color: var(--deep-rose);
     font: clamp(45px, 7vw, 75px) "Great Vibes", cursive;
-    margin: 20px 0;
 }
 
 .final-section p {
     color: #785E68;
-    font: 22px "Cormorant Garamond", serif;
+    font: 21px/1.7 "Cormorant Garamond", serif;
 }
 
 .final-heart {
+    margin-top: 20px;
     color: var(--rose);
     font-size: 35px;
-    margin-top: 25px;
 }
 
 /* ==========================================
@@ -785,131 +709,96 @@ img {
 ========================================== */
 
 footer {
+    padding: 35px 20px;
     text-align: center;
-    padding: 40px 20px;
     background: #F5DDE1;
     border-top: 1px solid var(--line);
 }
 
 .footer-logo {
     color: var(--deep-rose);
-    font: 36px "Great Vibes", cursive;
+    font: 35px "Great Vibes", cursive;
 }
 
 footer p {
-    color: #785E68;
-    font: 19px "Cormorant Garamond", serif;
     margin: 10px 0;
+    color: #785E68;
+    font: 18px "Cormorant Garamond", serif;
 }
 
 footer small {
     display: block;
+    margin-top: 15px;
     color: var(--muted);
     font-size: 10px;
-    margin-top: 18px;
 }
 
 /* ==========================================
-   GIFT MODAL
+   MODALS
 ========================================== */
 
-.gift-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 200;
-    display: none;
-    place-items: center;
-    padding: 20px;
-    background: rgba(74, 45, 57, .55);
-    backdrop-filter: blur(12px);
-    overflow-y: auto;
-}
-
-.gift-modal.show {
-    display: grid;
-}
-
-.gift-box {
-    position: relative;
-    width: 100%;
-    max-width: 520px;
-    padding: 45px 30px;
-    text-align: center;
-    border: 1px solid var(--rose);
-    border-radius: 25px;
-    background: linear-gradient(145deg, #FFF9F8, #F5DDE1);
-    box-shadow: 0 20px 80px #663F5044;
-    animation: modalShow .4s ease;
-}
-
-.modal-close {
-    position: absolute;
-    top: 15px;
-    right: 18px;
-    border: none;
-    background: transparent;
-    color: var(--deep-rose);
-    font-size: 21px;
-}
-
-.modal-gift {
-    font-size: 65px;
-    margin-bottom: 15px;
-}
-
-.gift-box > span {
-    color: #D47F98;
-    font-size: 9px;
-    letter-spacing: 3px;
-}
-
-.gift-box h2 {
-    color: var(--deep-rose);
-    font: 48px "Great Vibes", cursive;
-    margin: 15px 0;
-}
-
-.gift-box > p {
-    color: #785E68;
-    font: 20px/1.8 "Cormorant Garamond", serif;
-    margin-bottom: 20px;
-}
-
-.modal-signature {
-    color: #D47F98;
-    font: 27px "Great Vibes", cursive;
-    margin-bottom: 25px;
-}
-
-@keyframes modalShow {
-    from {
-        opacity: 0;
-        transform: translateY(30px) scale(.95);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-
-/* ==========================================
-   PHOTO VIEWER
-========================================== */
-
+.gift-modal,
 .photo-modal {
     position: fixed;
     inset: 0;
     z-index: 300;
     display: none;
     place-items: center;
-    padding: 30px;
-    background: rgba(74, 45, 57, .88);
+    padding: 18px;
+    background: rgba(74, 45, 57, .75);
     backdrop-filter: blur(10px);
 }
 
+.gift-modal.show,
 .photo-modal.show {
     display: grid;
+}
+
+.gift-box {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 40px 25px;
+    text-align: center;
+    border: 1px solid var(--rose);
+    border-radius: 25px;
+    background: linear-gradient(145deg, #FFF9F8, #F5DDE1);
+    animation: modalShow .4s ease;
+}
+
+.modal-close {
+    position: absolute;
+    top: 13px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    color: var(--deep-rose);
+    font-size: 22px;
+}
+
+.modal-gift {
+    margin-bottom: 12px;
+    font-size: 60px;
+}
+
+.gift-box h2 {
+    margin: 15px 0;
+    color: var(--deep-rose);
+    font: 42px "Great Vibes", cursive;
+}
+
+.gift-box > p {
+    margin-bottom: 20px;
+    color: #785E68;
+    font: 19px/1.7 "Cormorant Garamond", serif;
+}
+
+.modal-signature {
+    margin-bottom: 20px;
+    color: #D47F98;
+    font: 25px "Great Vibes", cursive;
 }
 
 .photo-modal img {
@@ -918,40 +807,48 @@ footer small {
     object-fit: contain;
     border: 2px solid var(--pink);
     border-radius: 15px;
-    box-shadow: 0 20px 70px #0005;
 }
 
 #closePhoto {
     position: absolute;
-    top: 25px;
-    right: 30px;
-    border: 1px solid var(--pink);
-    border-radius: 50%;
+    top: 20px;
+    right: 20px;
     width: 42px;
     height: 42px;
-    background: #FFF9F8;
+    border: 1px solid var(--pink);
+    border-radius: 50%;
+    background: var(--cream);
     color: var(--deep-rose);
     font-size: 20px;
 }
 
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
 /* ==========================================
-   TABLET RESPONSIVE
+   TABLET
 ========================================== */
 
 @media (max-width: 1050px) {
-
     .hero {
-        gap: 30px;
-        padding-left: 35px;
-        padding-right: 35px;
+        gap: 25px;
+        padding-inline: 35px;
     }
 
     .image-frame {
-        max-width: 330px;
+        max-width: 320px;
     }
 
     .cards {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .letter-card {
@@ -961,7 +858,6 @@ footer small {
     .surprise-card {
         grid-column: span 2;
     }
-
 }
 
 /* ==========================================
@@ -969,14 +865,23 @@ footer small {
 ========================================== */
 
 @media (max-width: 800px) {
+    html {
+        scroll-padding-top: 70px;
+    }
 
     .topbar {
         height: 65px;
-        padding: 10px 18px;
+        padding: 8px 17px;
     }
 
     .brand {
-        font-size: 28px;
+        font-size: 27px;
+    }
+
+    .menu-toggle {
+        display: block;
+        width: 42px;
+        height: 42px;
     }
 
     .nav {
@@ -985,13 +890,12 @@ footer small {
         top: 100%;
         left: 0;
         right: 0;
-        padding: 25px;
         flex-direction: column;
-        align-items: center;
-        gap: 25px;
+        gap: 18px;
+        padding: 22px;
         background: #FFF9F8;
         border-bottom: 1px solid var(--line);
-        box-shadow: 0 10px 25px #A85D7015;
+        box-shadow: var(--shadow);
     }
 
     .nav.active {
@@ -999,14 +903,8 @@ footer small {
     }
 
     .nav a {
+        padding: 7px;
         font-size: 14px;
-        padding: 5px;
-    }
-
-    .menu-toggle {
-        display: block;
-        width: 42px;
-        height: 42px;
     }
 
     .nav-button {
@@ -1018,9 +916,9 @@ footer small {
     .hero {
         display: flex;
         flex-direction: column;
+        gap: 30px;
         min-height: auto;
-        padding: 50px 22px 60px;
-        gap: 40px;
+        padding: 45px 18px 50px;
     }
 
     .hero-content {
@@ -1034,21 +932,21 @@ footer small {
     }
 
     .hero-content h1 {
-        font-size: clamp(58px, 12vw, 85px);
+        font-size: clamp(58px, 12vw, 82px);
     }
 
     .dear-name {
-        font-size: 48px;
+        font-size: 46px;
     }
 
     .hero-content > p {
-        font-size: 20px;
+        max-width: 480px;
+        font-size: 19px;
         line-height: 1.7;
-        padding: 0 5px;
     }
 
     .image-frame {
-        max-width: 300px;
+        max-width: 280px;
     }
 
     .music-player {
@@ -1058,25 +956,12 @@ footer small {
     /* CONTENT */
 
     .content-section {
-        padding: 65px 20px;
-    }
-
-    .section-heading {
-        margin-bottom: 30px;
-    }
-
-    .section-heading h2 {
-        font-size: 45px;
-    }
-
-    .section-heading p {
-        font-size: 18px;
-        line-height: 1.6;
+        padding: 60px 18px;
     }
 
     .cards {
-        grid-template-columns: 1fr;
-        gap: 20px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
     }
 
     .letter-card,
@@ -1085,12 +970,12 @@ footer small {
     }
 
     .card {
-        padding: 25px 22px;
+        padding: 24px 20px;
     }
 
     .letter-content {
         font-size: 18px;
-        line-height: 1.8;
+        line-height: 1.75;
     }
 
     .wish-list {
@@ -1101,34 +986,30 @@ footer small {
 
     .gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
+        gap: 10px;
     }
 
-    /* FINAL */
+    .gallery-grid img {
+        aspect-ratio: 3 / 4;
+        border-radius: 12px;
+    }
 
     .final-section {
-        padding: 75px 20px;
+        padding: 65px 18px;
     }
-
-    .final-section p {
-        font-size: 20px;
-        line-height: 1.7;
-    }
-
 }
 
 /* ==========================================
-   SMALL MOBILE
+   SMALL PHONE
 ========================================== */
 
 @media (max-width: 480px) {
-
     .welcome-screen::before {
         inset: 10px;
     }
 
     .welcome-content {
-        padding: 25px 10px;
+        padding: 20px 8px;
     }
 
     .welcome-tree {
@@ -1136,41 +1017,33 @@ footer small {
     }
 
     .welcome-subtitle {
-        font-size: 9px;
-        letter-spacing: 3px;
+        font-size: 8px;
+        letter-spacing: 2px;
     }
 
     .welcome-content h1 {
-        font-size: 57px;
+        font-size: 55px;
     }
 
     .welcome-content > p {
         font-size: 18px;
-        line-height: 1.6;
-    }
-
-    .enter-btn {
-        min-width: 0;
-        width: 100%;
-        max-width: 290px;
     }
 
     .welcome-bottom {
-        bottom: 23px;
         font-size: 8px;
         letter-spacing: 2px;
     }
 
     .hero {
-        padding: 45px 16px 55px;
+        padding: 40px 15px 45px;
     }
 
     .hero-content h1 {
-        font-size: 61px;
+        font-size: 58px;
     }
 
     .dear-name {
-        font-size: 43px;
+        font-size: 42px;
     }
 
     .eyebrow {
@@ -1179,160 +1052,133 @@ footer small {
     }
 
     .hero-content > p {
-        font-size: 19px;
+        font-size: 18px;
     }
 
     .image-frame {
-        max-width: 270px;
+        max-width: 250px;
     }
 
     .photo-caption {
-        font-size: 19px;
-        bottom: 23px;
+        bottom: 22px;
+        font-size: 18px;
     }
 
     .music-player {
-        gap: 10px;
-        padding: 10px 13px;
+        gap: 9px;
+        padding: 10px 12px;
     }
 
     .play-button {
-        width: 42px;
-        height: 42px;
-    }
-
-    .track-info strong {
-        font-size: 10px;
+        width: 40px;
+        height: 40px;
     }
 
     .christmas-banner {
-        gap: 12px;
-        padding: 30px 10px;
+        gap: 10px;
+        padding: 28px 10px;
     }
 
     .christmas-banner h2 {
-        font-size: 29px;
-    }
-
-    .christmas-banner span {
-        font-size: 8px;
-        letter-spacing: 2px;
+        font-size: 28px;
     }
 
     .banner-item {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .content-section {
-        padding: 55px 15px;
+        padding: 50px 14px;
     }
 
     .section-heading h2 {
-        font-size: 40px;
+        font-size: 39px;
+    }
+
+    .section-heading p {
+        font-size: 17px;
+        line-height: 1.5;
     }
 
     .card {
-        padding: 23px 18px;
+        padding: 22px 17px;
         border-radius: 18px;
     }
 
     .card h2 {
-        font-size: 30px;
+        font-size: 29px;
     }
 
     .letter-content {
         font-size: 17px;
+        line-height: 1.8;
     }
 
     .signature {
-        font-size: 19px;
+        font-size: 18px;
     }
 
     .signature strong {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .wish-list {
-        font-size: 17px;
+        font-size: 16px;
     }
 
     .gallery-grid {
-        gap: 9px;
-    }
-
-    .gallery-grid img {
-        border-radius: 12px;
+        gap: 8px;
     }
 
     .gift-illustration {
-        font-size: 75px;
+        font-size: 70px;
     }
 
     .gift-box {
-        padding: 40px 20px;
+        padding: 35px 18px;
     }
 
     .gift-box h2 {
-        font-size: 39px;
+        font-size: 37px;
     }
 
     .gift-box > p {
-        font-size: 18px;
-        line-height: 1.7;
+        font-size: 17px;
     }
 
     .final-section h2 {
-        font-size: 49px;
+        font-size: 47px;
     }
 
-    #closePhoto {
-        top: 15px;
-        right: 15px;
+    .final-section p {
+        font-size: 18px;
     }
-
 }
 
 /* ==========================================
-   EXTRA SMALL MOBILE
+   VERY SMALL PHONE
 ========================================== */
 
 @media (max-width: 360px) {
-
     .brand {
         font-size: 24px;
     }
 
     .hero-content h1 {
-        font-size: 53px;
+        font-size: 51px;
     }
 
     .dear-name {
-        font-size: 39px;
+        font-size: 38px;
     }
 
     .gallery-grid {
-        gap: 7px;
+        gap: 6px;
     }
 
     .card {
-        padding: 20px 15px;
+        padding: 19px 14px;
     }
-
-}
-
-/* ==========================================
-   TOUCH DEVICES
-========================================== */
-
-@media (hover: none) {
-
-    .card:hover,
-    .gallery-grid img:hover,
-    .gold-button:hover,
-    .enter-btn:hover {
-        transform: none;
-    }
-
 }
 
 /* ==========================================
@@ -1340,7 +1186,7 @@ footer small {
 ========================================== */
 
 ::selection {
-    background: #EBAFBD;
+    background: var(--pink);
     color: #663F50;
 }
 
@@ -1350,1146 +1196,20 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (hover: none) {
+    .card:hover,
+    .gallery-grid img:hover,
+    .gold-button:hover {
+        transform: none;
+    }
+}
 
+@media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
         scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-    }
-
-}
-=======
-
-/* ==========================================
-   CHRISTMAS FOR EVA
-   SOFT PINK CHRISTMAS THEME
-========================================== */
-
-:root {
-    --bg: #F7F3F0;
-    --bg-dark: #F5DDE1;
-    --pink: #EBAFBD;
-    --pink-light: #F9E8EC;
-    --rose: #D98FA3;
-    --deep-rose: #A85D70;
-    --cream: #FFF9F8;
-    --text: #5F4650;
-    --muted: #947B84;
-    --line: rgba(168, 93, 112, .22);
-    --shadow: 0 15px 45px rgba(168, 93, 112, .12);
-}
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 100px;
-}
-
-body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Manrope", sans-serif;
-    overflow-x: hidden;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button {
-    font: inherit;
-    cursor: pointer;
-}
-
-#snow {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 100;
-}
-
-/* ==========================================
-   WELCOME SCREEN
-========================================== */
-
-.welcome-screen {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: grid;
-    place-items: center;
-    padding: 20px;
-    background:
-        radial-gradient(ellipse at 50% 0%, #F9E8EC, transparent 55%),
-        radial-gradient(ellipse at 50% 100%, #F2C8D0, transparent 55%),
-        linear-gradient(135deg, #FFF9F8, #F5DDE1, #F7EAF0);
-    transition: opacity .8s ease, visibility .8s ease;
-}
-
-.welcome-screen.hidden {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-}
-
-.welcome-screen::before {
-    content: "";
-    position: absolute;
-    inset: 18px;
-    border: 1px solid rgba(168, 93, 112, .3);
-    border-radius: 20px;
-    pointer-events: none;
-}
-
-.welcome-content {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    max-width: 650px;
-    text-align: center;
-    padding: 45px 30px;
-}
-
-.welcome-tree {
-    font-size: 90px;
-    margin-bottom: 25px;
-    filter: drop-shadow(0 0 25px #EBAFBD88);
-    animation: treeFloat 3s ease-in-out infinite;
-}
-
-.welcome-subtitle {
-    color: var(--deep-rose);
-    letter-spacing: 5px;
-    font-size: 11px;
-    font-weight: 700;
-}
-
-.welcome-content h1 {
-    color: var(--deep-rose);
-    font: clamp(55px, 10vw, 95px)/1.1 "Great Vibes", cursive;
-    margin: 22px 0;
-    text-shadow: 0 0 25px #EBAFBD66;
-}
-
-.welcome-divider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    color: var(--rose);
-    font-size: 23px;
-    margin: 20px 0;
-}
-
-.welcome-divider span {
-    height: 1px;
-    width: 65px;
-    background: var(--rose);
-}
-
-.welcome-content > p {
-    color: #785E68;
-    font: 22px/1.8 "Cormorant Garamond", serif;
-    max-width: 480px;
-    margin: 0 auto 32px;
-}
-
-.enter-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    min-width: 260px;
-    padding: 17px 28px;
-    border: 1px solid #FFFFFF;
-    border-radius: 50px;
-    color: #663F50;
-    background: linear-gradient(135deg, #F5DDE1, #EBAFBD);
-    font-weight: 800;
-    font-size: 13px;
-    box-shadow: 0 10px 40px #D98FA355;
-    transition: .3s;
-}
-
-.enter-btn:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 45px #D98FA377;
-}
-
-.enter-btn .arrow {
-    font-size: 20px;
-}
-
-.welcome-footer {
-    margin-top: 35px;
-    color: var(--deep-rose);
-    font: 27px "Great Vibes", cursive;
-}
-
-.welcome-bottom {
-    position: absolute;
-    bottom: 35px;
-    color: var(--deep-rose);
-    font-size: 9px;
-    letter-spacing: 5px;
-}
-
-.welcome-decoration {
-    position: absolute;
-    color: var(--rose);
-    opacity: .35;
-    font-size: 50px;
-    animation: sparkle 4s ease-in-out infinite;
-}
-
-.decoration-one {
-    top: 15%;
-    left: 12%;
-}
-
-.decoration-two {
-    top: 25%;
-    right: 15%;
-    animation-delay: 1s;
-}
-
-.decoration-three {
-    bottom: 15%;
-    left: 18%;
-    animation-delay: 2s;
-}
-
-@keyframes treeFloat {
-    50% {
-        transform: translateY(-12px);
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
     }
 }
-
-@keyframes sparkle {
-    50% {
-        opacity: .8;
-        transform: rotate(25deg) scale(1.3);
-    }
-}
-
-/* ==========================================
-   MAIN WEBSITE
-========================================== */
-
-.website {
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 1s ease;
-}
-
-.website.visible {
-    opacity: 1;
-    visibility: visible;
-}
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    opacity: .2;
-    background-image: radial-gradient(#EBAFBD 1px, transparent 1px);
-    background-size: 45px 45px;
-}
-
-/* ==========================================
-   NAVBAR
-========================================== */
-
-.topbar {
-    position: sticky;
-    top: 0;
-    z-index: 90;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    padding: 15px clamp(18px, 5vw, 75px);
-    background: rgba(255, 249, 248, .94);
-    backdrop-filter: blur(18px);
-    border-bottom: 1px solid var(--line);
-    box-shadow: 0 5px 25px #A85D7010;
-}
-
-.brand {
-    color: var(--deep-rose);
-    font: 30px "Great Vibes", cursive;
-    white-space: nowrap;
-}
-
-.brand span {
-    color: var(--rose);
-}
-
-.nav {
-    display: flex;
-    gap: clamp(12px, 2.5vw, 35px);
-    font-size: 12px;
-    color: #785E68;
-}
-
-.nav a {
-    transition: .3s;
-}
-
-.nav a:hover {
-    color: var(--rose);
-}
-
-.nav-button {
-    padding: 11px 19px;
-    border-radius: 50px;
-    color: #663F50;
-    background: linear-gradient(135deg, #F5DDE1, #EBAFBD);
-    font-size: 11px;
-    font-weight: 800;
-}
-
-.menu-toggle {
-    display: none;
-    color: var(--deep-rose);
-    background: transparent;
-    border: none;
-    font-size: 25px;
-}
-
-/* ==========================================
-   HERO SECTION
-========================================== */
-
-.hero {
-    position: relative;
-    min-height: 680px;
-    display: grid;
-    grid-template-columns: .9fr 1.1fr;
-    align-items: center;
-    gap: 55px;
-    padding: 65px clamp(25px, 9vw, 130px);
-    background:
-        radial-gradient(ellipse at 15% 60%, #F5DDE1, transparent 50%),
-        radial-gradient(ellipse at 90% 10%, #EBAFBD44, transparent 45%),
-        linear-gradient(120deg, #FFF9F8, #F7E9ED);
-}
-
-.hero-decoration {
-    position: absolute;
-    top: 15%;
-    right: 8%;
-    font-size: 80px;
-    color: var(--rose);
-    opacity: .3;
-}
-
-.hero-image-area {
-    display: flex;
-    justify-content: center;
-}
-
-.image-frame {
-    position: relative;
-    width: 100%;
-    max-width: 400px;
-    padding: 12px;
-    border: 1px solid var(--rose);
-    border-radius: 220px 220px 25px 25px;
-    box-shadow: 0 20px 70px #A85D7020, 0 0 40px #EBAFBD33;
-    background: linear-gradient(145deg, #EBAFBD55, #FFFFFF88);
-}
-
-.hero-photo {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    border-radius: 210px 210px 17px 17px;
-    background: var(--bg-dark);
-}
-
-.image-decoration {
-    position: absolute;
-    top: 12%;
-    right: -18px;
-    z-index: 2;
-    color: var(--deep-rose);
-    font-size: 40px;
-}
-
-.photo-caption {
-    position: absolute;
-    bottom: 30px;
-    left: 50%;
-    transform: translateX(-50%);
-    padding: 12px 22px;
-    white-space: nowrap;
-    border-radius: 50px;
-    background: #FFF9F0E8;
-    border: 1px solid var(--rose);
-    color: var(--deep-rose);
-    font: 22px "Great Vibes", cursive;
-    box-shadow: 0 5px 20px #A85D7020;
-}
-
-.photo-caption span {
-    color: var(--rose);
-}
-
-.hero-content {
-    max-width: 650px;
-    text-align: center;
-    justify-self: center;
-}
-
-.eyebrow {
-    color: var(--deep-rose);
-    letter-spacing: 3px;
-    font-size: 10px;
-    line-height: 2;
-}
-
-.hero-content h1 {
-    margin: 22px 0 0;
-    color: var(--deep-rose);
-    font: clamp(65px, 8vw, 110px)/1 "Great Vibes", cursive;
-    text-shadow: 0 0 25px #EBAFBD55;
-}
-
-.dear-name {
-    margin: 0 0 25px;
-    color: #D47F98;
-    font: clamp(38px, 5vw, 65px) "Great Vibes", cursive;
-}
-
-.hero-content > p {
-    color: #785E68;
-    font: 22px/1.9 "Cormorant Garamond", serif;
-    max-width: 530px;
-    margin: 0 auto 28px;
-}
-
-.gold-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 14px 25px;
-    border: 1px solid #FFFFFF;
-    border-radius: 50px;
-    background: linear-gradient(135deg, #F5DDE1, #D98FA3);
-    color: #663F50;
-    font-size: 12px;
-    font-weight: 800;
-    box-shadow: 0 8px 25px #D98FA333;
-    transition: .3s;
-}
-
-.gold-button:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 35px #D98FA366;
-}
-
-/* ==========================================
-   MUSIC PLAYER
-========================================== */
-
-.music-player {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    max-width: 400px;
-    margin: 35px auto 0;
-    padding: 13px 18px;
-    background: #FFFFFFCC;
-    border: 1px solid var(--pink);
-    border-radius: 60px;
-    box-shadow: 0 10px 30px #A85D7018;
-}
-
-.play-button {
-    width: 45px;
-    height: 45px;
-    flex-shrink: 0;
-    border: none;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #F5DDE1, #D98FA3);
-    color: #663F50;
-    font-size: 17px;
-}
-
-.track-info {
-    flex: 1;
-    min-width: 0;
-    text-align: left;
-}
-
-.track-info strong {
-    display: block;
-    color: var(--deep-rose);
-    font-size: 11px;
-}
-
-.track-info small {
-    display: block;
-    margin-top: 5px;
-    color: var(--muted);
-    font-size: 10px;
-}
-
-.music-icon {
-    color: var(--rose);
-    font-size: 25px;
-}
-
-/* ==========================================
-   CHRISTMAS BANNER
-========================================== */
-
-.christmas-banner {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 35px;
-    padding: 45px 20px;
-    text-align: center;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    background: linear-gradient(90deg, #F5DDE1, #FCECEF, #F5DDE1);
-}
-
-.christmas-banner span {
-    color: var(--deep-rose);
-    font-size: 9px;
-    letter-spacing: 4px;
-}
-
-.christmas-banner h2 {
-    color: var(--deep-rose);
-    font: 40px "Great Vibes", cursive;
-    margin-top: 8px;
-}
-
-.banner-item {
-    color: var(--rose);
-    font-size: 40px;
-}
-
-/* ==========================================
-   CONTENT SECTIONS
-========================================== */
-
-.content-section {
-    padding: 90px clamp(18px, 5vw, 75px);
-    background:
-        radial-gradient(ellipse at center, #F5DDE166, transparent 75%);
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.section-heading > span {
-    color: var(--deep-rose);
-    letter-spacing: 4px;
-    font-size: 10px;
-}
-
-.section-heading h2 {
-    color: var(--deep-rose);
-    font: clamp(38px, 5vw, 55px) "Great Vibes", cursive;
-    margin: 13px 0;
-}
-
-.section-heading p {
-    color: var(--muted);
-    font: 19px "Cormorant Garamond", serif;
-}
-
-/* ==========================================
-   CARDS
-========================================== */
-
-.cards {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr 1fr;
-    gap: 22px;
-    max-width: 1450px;
-    margin: auto;
-}
-
-.card {
-    min-width: 0;
-    padding: 28px 24px;
-    border: 1px solid #E8C5CE;
-    border-radius: 22px;
-    background: linear-gradient(145deg, #FFFFFF, #FFF5F6);
-    box-shadow: var(--shadow);
-    transition: transform .3s, border-color .3s;
-}
-
-.card:hover {
-    transform: translateY(-7px);
-    border-color: var(--rose);
-    box-shadow: 0 18px 45px #A85D7020;
-}
-
-.card-icon {
-    color: var(--rose);
-    font-size: 27px;
-    margin-bottom: 18px;
-}
-
-.card-label {
-    display: block;
-    color: #D47F98;
-    font-size: 9px;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
-}
-
-.card h2 {
-    color: var(--deep-rose);
-    font: 32px "Great Vibes", cursive;
-    margin-bottom: 20px;
-}
-
-/* ==========================================
-   LETTER
-========================================== */
-
-.letter-content {
-    color: #785E68;
-    font: 18px/1.75 "Cormorant Garamond", serif;
-}
-
-.letter-content p {
-    margin-bottom: 13px;
-}
-
-.signature {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    margin-top: 25px;
-    color: var(--deep-rose);
-    font: 22px "Cormorant Garamond", serif;
-}
-
-.signature strong {
-    font: 27px "Great Vibes", cursive;
-    margin-top: 5px;
-}
-
-/* ==========================================
-   WISH LIST
-========================================== */
-
-.wish-list {
-    display: grid;
-    gap: 18px;
-    color: #785E68;
-    font: 18px/1.6 "Cormorant Garamond", serif;
-}
-
-.wish-list p {
-    padding: 12px;
-    background: #FCECEF;
-    border-radius: 12px;
-}
-
-/* ==========================================
-   GALLERY
-========================================== */
-
-.gallery-description {
-    color: var(--muted);
-    font: 18px "Cormorant Garamond", serif;
-    margin: -10px 0 18px;
-}
-
-.gallery-container {
-    max-width: 1100px;
-    margin: auto;
-}
-
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-}
-
-.gallery-grid img {
-    width: 100%;
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
-    border-radius: 15px;
-    border: 1px solid var(--pink);
-    background: var(--bg-dark);
-    cursor: zoom-in;
-    transition: transform .3s, filter .3s;
-    box-shadow: 0 5px 15px #A85D7015;
-}
-
-.gallery-grid img:hover {
-    transform: scale(1.04);
-    filter: brightness(1.05);
-}
-
-.gallery-note {
-    color: var(--muted);
-    font-size: 11px;
-    text-align: center;
-    margin-top: 20px;
-}
-
-/* ==========================================
-   SURPRISE GIFT
-========================================== */
-
-.gift-illustration {
-    text-align: center;
-    font-size: 90px;
-    padding: 15px;
-    filter: drop-shadow(0 0 20px #EBAFBD88);
-    animation: giftFloat 3s ease-in-out infinite;
-}
-
-.surprise-card > p {
-    color: var(--muted);
-    font: 19px/1.7 "Cormorant Garamond", serif;
-    text-align: center;
-}
-
-.gift-button {
-    display: flex;
-    margin: 25px auto 0;
-}
-
-@keyframes giftFloat {
-    50% {
-        transform: translateY(-10px) rotate(5deg);
-    }
-}
-
-/* ==========================================
-   FINAL SECTION
-========================================== */
-
-.final-section {
-    text-align: center;
-    padding: 90px 20px;
-    background:
-        radial-gradient(ellipse at center, #F5DDE1, transparent 75%),
-        #FFF9F8;
-    border-top: 1px solid var(--line);
-}
-
-.final-star {
-    color: var(--rose);
-    font-size: 55px;
-    margin-bottom: 20px;
-}
-
-.final-section > span {
-    color: var(--deep-rose);
-    font-size: 10px;
-    letter-spacing: 5px;
-}
-
-.final-section h2 {
-    color: var(--deep-rose);
-    font: clamp(45px, 7vw, 75px) "Great Vibes", cursive;
-    margin: 20px 0;
-}
-
-.final-section p {
-    color: #785E68;
-    font: 22px "Cormorant Garamond", serif;
-}
-
-.final-heart {
-    color: var(--rose);
-    font-size: 35px;
-    margin-top: 25px;
-}
-
-/* ==========================================
-   FOOTER
-========================================== */
-
-footer {
-    text-align: center;
-    padding: 40px 20px;
-    background: #F5DDE1;
-    border-top: 1px solid var(--line);
-}
-
-.footer-logo {
-    color: var(--deep-rose);
-    font: 36px "Great Vibes", cursive;
-}
-
-footer p {
-    color: #785E68;
-    font: 19px "Cormorant Garamond", serif;
-    margin: 10px 0;
-}
-
-footer small {
-    display: block;
-    color: var(--muted);
-    font-size: 10px;
-    margin-top: 18px;
-}
-
-/* ==========================================
-   GIFT MODAL
-========================================== */
-
-.gift-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 200;
-    display: none;
-    place-items: center;
-    padding: 20px;
-    background: rgba(74, 45, 57, .55);
-    backdrop-filter: blur(12px);
-}
-
-.gift-modal.show {
-    display: grid;
-}
-
-.gift-box {
-    position: relative;
-    width: 100%;
-    max-width: 520px;
-    padding: 45px 30px;
-    text-align: center;
-    border: 1px solid var(--rose);
-    border-radius: 25px;
-    background: linear-gradient(145deg, #FFF9F8, #F5DDE1);
-    box-shadow: 0 20px 80px #663F5044;
-    animation: modalShow .4s ease;
-}
-
-.modal-close {
-    position: absolute;
-    top: 15px;
-    right: 18px;
-    border: none;
-    background: transparent;
-    color: var(--deep-rose);
-    font-size: 21px;
-}
-
-.modal-gift {
-    font-size: 65px;
-    margin-bottom: 15px;
-}
-
-.gift-box > span {
-    color: #D47F98;
-    font-size: 9px;
-    letter-spacing: 3px;
-}
-
-.gift-box h2 {
-    color: var(--deep-rose);
-    font: 48px "Great Vibes", cursive;
-    margin: 15px 0;
-}
-
-.gift-box > p {
-    color: #785E68;
-    font: 20px/1.8 "Cormorant Garamond", serif;
-    margin-bottom: 20px;
-}
-
-.modal-signature {
-    color: #D47F98;
-    font: 27px "Great Vibes", cursive;
-    margin-bottom: 25px;
-}
-
-@keyframes modalShow {
-    from {
-        opacity: 0;
-        transform: translateY(30px) scale(.95);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-
-/* ==========================================
-   PHOTO VIEWER
-========================================== */
-
-.photo-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 300;
-    display: none;
-    place-items: center;
-    padding: 30px;
-    background: rgba(74, 45, 57, .88);
-    backdrop-filter: blur(10px);
-}
-
-.photo-modal.show {
-    display: grid;
-}
-
-.photo-modal img {
-    max-width: min(90vw, 650px);
-    max-height: 85vh;
-    object-fit: contain;
-    border: 2px solid var(--pink);
-    border-radius: 15px;
-    box-shadow: 0 20px 70px #0005;
-}
-
-#closePhoto {
-    position: absolute;
-    top: 25px;
-    right: 30px;
-    border: 1px solid var(--pink);
-    border-radius: 50%;
-    width: 42px;
-    height: 42px;
-    background: #FFF9F8;
-    color: var(--deep-rose);
-    font-size: 20px;
-}
-
-/* ==========================================
-   RESPONSIVE TABLET
-========================================== */
-
-@media(max-width: 1050px) {
-
-    .hero {
-        gap: 30px;
-        padding-left: 35px;
-        padding-right: 35px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .surprise-card {
-        grid-column: span 2;
-    }
-}
-
-/* ==========================================
-   RESPONSIVE MOBILE
-========================================== */
-
-@media(max-width: 800px) {
-
-    .topbar {
-        padding: 13px 18px;
-    }
-
-    .nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        padding: 25px;
-        flex-direction: column;
-        align-items: center;
-        gap: 25px;
-        background: #FFF9F8;
-        border-bottom: 1px solid var(--line);
-        box-shadow: 0 10px 25px #A85D7015;
-    }
-
-    .nav.active {
-        display: flex;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-button {
-        display: none;
-    }
-
-    .hero {
-        grid-template-columns: 1fr;
-        padding: 45px 20px 60px;
-        gap: 45px;
-    }
-
-    .hero-content {
-        order: -1;
-    }
-
-    .image-frame {
-        max-width: 320px;
-    }
-
-    .hero-content > p {
-        font-size: 20px;
-    }
-
-    .content-section {
-        padding-top: 65px;
-    }
-}
-
-/* ==========================================
-   SMALL MOBILE
-========================================== */
-
-@media(max-width: 560px) {
-
-    .brand {
-        font-size: 26px;
-    }
-
-    .welcome-content {
-        padding: 30px 12px;
-    }
-
-    .welcome-tree {
-        font-size: 70px;
-    }
-
-    .welcome-subtitle {
-        font-size: 9px;
-        letter-spacing: 3px;
-    }
-
-    .welcome-content h1 {
-        font-size: 58px;
-    }
-
-    .welcome-content > p {
-        font-size: 19px;
-    }
-
-    .enter-btn {
-        min-width: 0;
-        width: 100%;
-        max-width: 290px;
-    }
-
-    .welcome-bottom {
-        font-size: 8px;
-        letter-spacing: 3px;
-    }
-
-    .hero {
-        padding-top: 45px;
-    }
-
-    .hero-content h1 {
-        font-size: 68px;
-    }
-
-    .eyebrow {
-        font-size: 8px;
-        letter-spacing: 2px;
-    }
-
-    .music-player {
-        padding: 10px 13px;
-    }
-
-    .christmas-banner {
-        gap: 15px;
-        padding: 35px 12px;
-    }
-
-    .christmas-banner h2 {
-        font-size: 32px;
-    }
-
-    .banner-item {
-        font-size: 25px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .surprise-card {
-        grid-column: auto;
-    }
-
-    .card {
-        padding: 23px 19px;
-    }
-
-    .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 8px;
-    }
-
-    .gift-box {
-        padding: 40px 22px;
-    }
-
-    .gift-box h2 {
-        font-size: 40px;
-    }
-
-    .gift-box > p {
-        font-size: 18px;
-    }
-
-    #closePhoto {
-        top: 15px;
-        right: 15px;
-    }
-}
-
-/* ==========================================
-   ACCESSIBILITY & GENERAL
-========================================== */
-
-::selection {
-    background: #EBAFBD;
-    color: #663F50;
-}
-
-.card,
-.gold-button,
-.enter-btn,
-.gallery-grid img,
-.nav a {
-    transition: all .3s ease;
-}
-
-button:focus-visible,
-a:focus-visible {
-    outline: 2px solid var(--deep-rose);
-    outline-offset: 4px;
-}
->>>>>>> f609cde36c1a44dfbeb8c7e07e25e1f6e20aac98
