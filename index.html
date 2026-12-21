@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Christmas for Eva</title>
+
+    <link rel="icon" href="assets/icons/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Snowfall -->
+    <canvas id="snow"></canvas>
+
+    <!-- =================================
+         WELCOME SCREEN
+    ================================== -->
+    <section class="welcome-screen" id="welcomeScreen">
+      <div class="welcome-decoration decoration-one">✦</div>
+      <div class="welcome-decoration decoration-two">❄</div>
+      <div class="welcome-decoration decoration-three">✧</div>
+
+      <div class="welcome-content">
+        <div class="welcome-tree">☃️🎄🎅</div>
+
+        <span class="welcome-subtitle"> A SPECIAL CHRISTMAS SURPRISE </span>
+
+        <h1>Merry Christmas Vaaa</h1>
+
+        <div class="welcome-divider">
+          <span></span>
+          ♡
+          <span></span>
+        </div>
+
+        <p>A little Christmas surprise has been prepared especially for you.</p>
+
+        <button class="enter-btn" id="enterBtn">
+          Enter Christmas
+          <span class="arrow">➡️☃️</span>
+        </button>
+
+        <div class="welcome-footer">Made with care for Eva ♡</div>
+      </div>
+
+      <div class="welcome-bottom">DECEMBER 25 · CHRISTMAS DAY</div>
+    </section>
+
+    <!-- =================================
+         MAIN WEBSITE
+    ================================== -->
+    <main class="website" id="website">
+      <!-- Navigation -->
+      <header class="topbar">
+        <a href="#home" class="brand"> Christmas <span>♡</span> </a>
+
+        <nav class="nav" id="nav">
+          <a href="#home">Home</a>
+          <a href="#message">Message</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#surprise">Surprise</a>
+        </nav>
+
+        <a href="#message" class="nav-button"> A Special Message ♡ </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+      </header>
+
+      <!-- =================================
+             HERO SECTION
+        ================================== -->
+      <section class="hero" id="home">
+        <div class="hero-decoration">✧</div>
+
+        <div class="hero-image-area">
+          <div class="image-frame">
+            <img
+              src="assets/images/eva-main.jpg"
+              alt="Eva"
+              class="hero-photo"
+              id="heroPhoto"
+            />
+
+            <div class="image-decoration">♡</div>
+
+            <div class="photo-caption">Kmeng toch <span>♡</span></div>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <span class="eyebrow"> ✦ A LITTLE CHRISTMAS SURPRISE ✦ </span>
+
+          <h1>Merry Christmas</h1>
+
+          <div class="dear-name">Dear Eva</div>
+
+          <p>
+            May your Christmas be filled with happiness, beautiful memories,
+            peaceful moments, and endless reasons to smile.
+          </p>
+
+          <a href="#message" class="gold-button"> Read Your Message ♡ </a>
+
+          <!-- Music Player -->
+          <div class="music-player">
+            <button
+              class="play-button"
+              id="playBtn"
+              aria-label="Play or pause music"
+            >
+              ▶
+            </button>
+
+            <div class="track-info">
+              <strong>Christmas Melody</strong>
+              <small id="musicStatus">Ready to play</small>
+            </div>
+
+            <div class="music-icon">♫</div>
+
+            <audio
+              id="christmasMusic"
+              src="assets/music/christmas-song.mp3"
+              preload="none"
+              loop
+            ></audio>
+          </div>
+        </div>
+      </section>
+
+      <!-- Christmas Banner -->
+      <section class="christmas-banner">
+        <div class="banner-item">❄</div>
+
+        <div>
+          <span>DECEMBER 25</span>
+          <h2>Christmas Wishes for Eva</h2>
+        </div>
+
+        <div class="banner-item">♡</div>
+      </section>
+
+      <!-- =================================
+             MESSAGE SECTION
+        ================================== -->
+      <section class="content-section" id="message">
+        <div class="section-heading">
+          <span>A MESSAGE FOR YOU</span>
+
+          <h2>A Little Christmas Letter</h2>
+
+          <p>Some words to make your Christmas a little brighter.</p>
+        </div>
+
+        <div class="cards">
+          <!-- Letter Card -->
+          <article class="card letter-card">
+            <div class="card-icon">💌</div>
+
+            <span class="card-label">CHRISTMAS LETTER</span>
+
+            <h2>Dear Eva,</h2>
+
+            <div class="letter-content">
+              <p>Merry Christmas, Eva!</p>
+
+              <p>
+                Even if life doesn't always give you the happiness you deserve,
+                I hope you never lose your beautiful smile.
+              </p>
+
+              <p>
+                I hope one day you meet someone who loves you sincerely,
+                understands your silence, respects your feelings, and never
+                makes you question your worth.
+              </p>
+
+              <p>
+                May you find the person your heart has been waiting for, someone
+                who chooses you every day and makes you feel that you are truly
+                loved.
+              </p>
+
+              <p>
+                And if that happiness takes time to find, I hope life treats you
+                gently along the way.
+              </p>
+
+              <p>
+                You deserve a love that feels like home. Merry Christmas and may
+                your New Year be filled with the happiness your heart deserves.
+                ♡
+              </p>
+            </div>
+
+            <div class="signature">
+              With warm wishes,
+              <strong>Someone who silently wishes you happiness ♡</strong>
+            </div>
+          </article>
+          
+
+          <!-- Christmas Wish Card -->
+          <article class="card wish-card">
+            <div class="card-icon">✨</div>
+
+            <span class="card-label">MY CHRISTMAS WISHES</span>
+
+            <h2>For Your Happiness</h2>
+
+            <div class="wish-list">
+              <p>✨ May you always find reasons to smile. 😊</p>
+
+              <p>🌟 May your dreams come closer every day. 💫</p>
+
+              <p>☃️ May your heart always feel peaceful. 🤍</p>
+
+              <p>🌷 May you meet wonderful people. 🫶</p>
+
+              <p>🎁 May the coming year bring new opportunities. 🌈</p>
+            </div>
+          </article>
+
+          <!-- Surprise Card -->
+          <article class="card surprise-card" id="surprise">
+            <div class="card-icon">🎁</div>
+
+            <span class="card-label">A LITTLE SURPRISE</span>
+
+            <h2>Something for You</h2>
+
+            <div class="gift-illustration">🎁</div>
+
+            <p>There is a little Christmas message waiting for you.</p>
+
+            <button class="gold-button gift-button" id="giftBtn">
+              Open Your Gift ♡
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- =================================
+             GALLERY SECTION
+        ================================== -->
+      <section class="content-section gallery-section" id="gallery">
+        <div class="section-heading">
+          <span>BEAUTIFUL MOMENTS</span>
+
+          <h2>Eva's Gallery</h2>
+
+          <p>A collection of lovely pictures and memories.</p>
+        </div>
+
+        <div class="gallery-container">
+          <div class="gallery-grid">
+            <img
+              src="assets/images/eva-1.jpg"
+              alt="Eva photo 1"
+              class="gallery-photo"
+            />
+
+            <img
+              src="assets/images/eva-2.jpg"
+              alt="Eva photo 2"
+              class="gallery-photo"
+            />
+
+            <img
+              src="assets/images/eva-3.jpg"
+              alt="Eva photo 3"
+              class="gallery-photo"
+            />
+
+            <img
+              src="assets/images/eva-4.jpg"
+              alt="Eva photo 4"
+              class="gallery-photo"
+            />
+
+            <img
+              src="assets/images/eva-5.jpg"
+              alt="Eva photo 5"
+              class="gallery-photo"
+            />
+
+            <img
+              src="assets/images/eva-6.jpg"
+              alt="Eva photo 6"
+              class="gallery-photo"
+            />
+          </div>
+
+          <p class="gallery-note">Every picture tells a little story ♡</p>
+        </div>
+      </section>
+
+      <!-- =================================
+             FINAL SECTION
+        ================================== -->
+      <section class="final-section">
+        <div class="final-star">✧</div>
+
+        <span>WITH WARM WISHES</span>
+
+        <h2>Merry Christmas, Eva!</h2>
+
+        <p>May your Christmas be as lovely as your smile.</p>
+
+        <div class="final-heart">♡</div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div class="footer-logo">Christmas for Eva</div>
+
+        <p>A special Christmas wish.</p>
+
+        <small> Christmas 2026 ♡ </small>
+      </footer>
+    </main>
+
+    <!-- =================================
+         GIFT MODAL
+    ================================== -->
+    <div class="gift-modal" id="giftModal">
+      <div class="gift-box">
+        <button class="modal-close" id="closeGift" aria-label="Close gift">
+          ✕
+        </button>
+
+        <div class="modal-gift">🎁</div>
+
+        <span></span>
+
+        <h2>Merry Christmas Vaaa!</h2>
+
+        <p>
+          I hope this Christmas brings you beautiful memories, genuine
+          happiness, and many wonderful moments. Keep smiling, keep believing in
+          yourself, and never stop dreaming.
+        </p>
+
+        <div class="modal-signature">Best Christmas Wishes ♡</div>
+
+        <button class="gold-button" id="doneBtn">Thank You ♡</button>
+      </div>
+    </div>
+
+    <!-- =================================
+         PHOTO VIEWER
+    ================================== -->
+    <div class="photo-modal" id="photoModal">
+      <button id="closePhoto" aria-label="Close photo">✕</button>
+
+      <img src="" alt="Selected photo" id="fullPhoto" />
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
